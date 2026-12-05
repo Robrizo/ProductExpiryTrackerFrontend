@@ -51,7 +51,7 @@ const ProductDetailPage = () => {
 
         {isLoading ? (
           <div className="bg-white rounded-xl border border-gray-200 p-12 text-center">
-            <div className="inline-block animate-spin rounded-full h-8 w-8 border-4 border-gray-200 border-t-gray-800 mb-3"></div>
+            <div className="inline-block animate-spin rounded-full h-8 w-8 border-4 border-blue-200 border-t-blue-800 mb-3"></div>
             <p className="text-sm text-gray-500">Loading product details...</p>
           </div>
         ) : error || !product ? (
